@@ -1,0 +1,16 @@
+*{
+  padding:0;
+  margin:0;
+}
+
+body{
+  background-color: black;
+  color: white;
+}
+
+.card{
+  height: 60px;
+  background-color: pink;
+  padding: 20px;
+  text-align: center;
+}
